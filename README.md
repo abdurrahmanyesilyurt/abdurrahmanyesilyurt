@@ -12,6 +12,7 @@ Most of my client work lives in private repositories, so here are the live produ
 
 | Product | What it is | My part |
 | --- | --- | --- |
+| [Ecoasistan](https://ecoasistan.com) | AI assistant that turns Gmail and Google Calendar into one daily feed of appointments, tasks and deadlines — web, iOS and Android | My own product: the NestJS API, the Claude API pipeline, the Next.js web app and the Expo mobile app |
 | [EcoYazılım](https://www.ecoyazilim.com) | Management platform for environmental and occupational-safety consultancies — web, iOS and Android | The shared ASP.NET Core 8 API, the Next.js web app, and team work on the Expo mobile app |
 | [Ekonaz Karbon](https://www.ekocarbon.com.tr) | Corporate carbon footprint calculation and reporting — web, iOS and Android | The emission calculation and report approval backend, the Next.js portal and the Expo app |
 | [Zenmiral](https://www.zenmiral.com) | Direct-selling e-commerce platform with a seller marketplace | Most of the ASP.NET Core 8 backend: commission engine, payments, e-invoice and shipping integrations |
