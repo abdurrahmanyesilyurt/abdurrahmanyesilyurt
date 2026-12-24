@@ -15,6 +15,7 @@ Most of my client work lives in private repositories, so here are the live produ
 | [EcoYazılım](https://www.ecoyazilim.com) | Management platform for environmental and occupational-safety consultancies — web, iOS and Android | The shared ASP.NET Core 8 API, the Next.js web app, and team work on the Expo mobile app |
 | [Ekonaz Karbon](https://www.ekocarbon.com.tr) | Corporate carbon footprint calculation and reporting — web, iOS and Android | The emission calculation and report approval backend, the Next.js portal and the Expo app |
 | [Zenmiral](https://www.zenmiral.com) | Direct-selling e-commerce platform with a seller marketplace | Most of the ASP.NET Core 8 backend: commission engine, payments, e-invoice and shipping integrations |
+| [KOBEDER](https://kobeder.com) | Member app of the Konya Beşiktaş Supporters' Association — web, iOS and Android | Team work on the NestJS API and the Expo mobile app, plus the App Store and Google Play releases |
 | [NakliyeKoop](https://www.nakliyekoop.com) | Queue and dispatch system for freight cooperatives — web and Android | The Flutter app, most of the NestJS backend and CI/CD on AWS |
 
 ---
