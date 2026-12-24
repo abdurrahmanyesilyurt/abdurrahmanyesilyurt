@@ -14,8 +14,22 @@ Most of my client work lives in private repositories, so here are the live produ
 | --- | --- | --- |
 | [EcoYazılım](https://www.ecoyazilim.com) | Management platform for environmental and occupational-safety consultancies — web, iOS and Android | The shared ASP.NET Core 8 API, the Next.js web app, and team work on the Expo mobile app |
 | [Ekonaz Karbon](https://www.ekocarbon.com.tr) | Corporate carbon footprint calculation and reporting — web, iOS and Android | The emission calculation and report approval backend, the Next.js portal and the Expo app |
-| [Sayvera Global](https://www.sayveraglobal.com) | Direct-selling e-commerce platform with a seller marketplace | Most of the ASP.NET Core 8 backend: commission engine, payments, e-invoice and shipping integrations |
+| [Zenmiral](https://www.zenmiral.com) | Direct-selling e-commerce platform with a seller marketplace | Most of the ASP.NET Core 8 backend: commission engine, payments, e-invoice and shipping integrations |
 | [NakliyeKoop](https://www.nakliyekoop.com) | Queue and dispatch system for freight cooperatives — web and Android | The Flutter app, most of the NestJS backend and CI/CD on AWS |
+
+---
+
+### 📂 Open-source projects
+
+Portfolio projects with the full source, tests and CI:
+
+| Repository | What it is | Built with |
+| --- | --- | --- |
+| [seatflow](https://github.com/abdurrahmanyesilyurt/seatflow) | Event-driven seat reservation on microservices, with a saga, compensation and seat locks | .NET 10, RabbitMQ, Redis, OpenTelemetry, Docker, Kubernetes |
+| [tersane-entegrasyon](https://github.com/abdurrahmanyesilyurt/tersane-entegrasyon) | Demo shipyard app integrated with a mock ERP, plus an RPA bot | ASP.NET Core MVC, SQL Server, Polly, Playwright, React |
+| [mevzuat-rag](https://github.com/abdurrahmanyesilyurt/mevzuat-rag) | Question answering over Turkish legislation with paragraph-level citations | Python, PostgreSQL, pgvector, BM25, Claude API |
+| [mevzuat-agent](https://github.com/abdurrahmanyesilyurt/mevzuat-agent) | Long-running compliance audit agent with parallel sub-agents and a citation verifier | Python, SQLite, OpenTelemetry, Claude API |
+| [llm-router](https://github.com/abdurrahmanyesilyurt/llm-router) | Gateway in front of Claude with a semantic cache and model routing | Python, Redis, Prometheus, Grafana |
 
 ---
 
